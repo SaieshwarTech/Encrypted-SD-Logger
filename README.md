@@ -2,11 +2,11 @@
 
 [![Platform](https://img.shields.io/badge/platform-ESP32-blue.svg)](https://www.espressif.com/en/products/socs/esp32)
 [![Language](https://img.shields.io/badge/language-C%2B%2B%20(Arduino)-orange.svg)](https://www.arduino.cc/)
-[![Level](https://img.shields.io/badge/level-Intermediate-green.svg)](#)
+[![Level](https://img.shields.io/badge/level-Beginner-green.svg)](#)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> Access events encrypted (AES) and stored on SD; survives network outage.
+> ESP32 IoT security project (Arduino/C++): Access events encrypted (AES) and stored on SD; survives network outage
 
 An **ESP32 IoT security** project focused on at-rest encryption, offline resilience.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
@@ -27,7 +27,7 @@ At-rest encryption, offline resilience.
 ```mermaid
 flowchart LR
     A[Input: RC522 SPI] --> B[Controller: ESP32]
-    B --> C[Output: AES to SD card]
+    B --> C[Output: Signed / encrypted telemetry]
     B --> D[Wi-Fi, TLS, MQTT]
     D --> E[Backend: Node + Express]
     E --> F[(MongoDB)]
@@ -53,8 +53,13 @@ Encrypted-SD-Logger/
 - Hash any UIDs/PINs; use **TLS** or **signed payloads** for telemetry.
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
+## Keywords
+Encrypted Offline SD Card Logger · ESP32 · ESP32, SD card module, RC522 · At-rest encryption, offline resilience. · Arduino · C++ ·
+IoT security · embedded systems · hardware security · firmware · cybersecurity ·
+Espressif ESP32 · secure IoT · esp32 · esp32-arduino · iot · iot-security · internet-of-things · embedded · embedded-systems · arduino · cybersecurity · security
+
 ## Topics
-`esp32` `iot` `iot-security` `embedded` `arduino` `cybersecurity` `hardware-security` `firmware` `encrypted` `logger`
+`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `rc522` `aes-encryption` `encryption` `encrypted` `logger`
 
 ---
 
